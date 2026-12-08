@@ -855,7 +855,7 @@ impl eframe::App for SentinelApp {
                     if ui.add_enabled(
                         !key_device.is_empty() && !waiting,
                         egui::Button::new(RichText::new(arm_txt).color(arm_color))
-                            .stroke(Stroke::new(1.0, arm_color)),
+                            .stroke(Stroke::new(1.0_f32, arm_color)),
                     )
                     .on_hover_text(arm_tooltip)
                     .clicked()
@@ -1144,7 +1144,7 @@ fn dark_visuals() -> egui::Visuals {
     v.window_fill = Color32::from_rgb(30, 30, 38);
     v.extreme_bg_color = Color32::from_rgb(14, 14, 18);
     v.faint_bg_color = Color32::from_rgb(28, 28, 36);
-    v.widgets.noninteractive.bg_stroke = Stroke::new(1.0, Color32::from_rgb(50, 50, 60));
+    v.widgets.noninteractive.bg_stroke = Stroke::new(1.0_f32, Color32::from_rgb(50, 50, 60));
     v
 }
 
